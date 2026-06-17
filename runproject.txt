@@ -1,0 +1,8 @@
+cd C:\Users\dell\Documents\AiAcademicAnalyzer\backend
+.\venv\Scripts\Activate.ps1
+uvicorn main:app --reload --port 8000
+Terminal 2 — UI
+
+
+cd C:\Users\dell\Documents\AiAcademicAnalyzer
+npm run dev
